@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────
+# BEFLY SECURITY .gitignore patterns
+# Append to your existing .gitignore
+# ─────────────────────────────────────────────────────
+
+# Environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# IDE/editor secrets
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+.vscode/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker secrets
+docker-compose.override.yml
+
+# Terraform state (contains secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Coverage reports (may contain paths)
+coverage/
+.nyc_output/
