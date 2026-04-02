@@ -2,7 +2,7 @@
   <img src="https://befly.com.br/wp-content/uploads/2023/02/LOGO-BEFLY-2-copy-2048x421.webp" alt="Befly" width="280">
 </p>
 
-<h1 align="center">befly-eng-toolkit</h1>
+<h1 align="center">befly-lovable-pipeline</h1>
 
 <p align="center">
   <strong>Workflow de IAs — Do MVP para Produção</strong><br>
@@ -328,12 +328,6 @@ Refatora código React do Lovable para padrões de produção.
 
 ---
 
-## Licença
-
-Uso interno — Befly Engineering. Não distribuir externamente.
-
----
-
 <p align="center">
-  <strong>Befly Engineering</strong> · Software Engineering · 2026
+  <strong>Befly Tech</strong> · 2026
 </p>
